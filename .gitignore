@@ -1,0 +1,11 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+.DS_Store
+Thumbs.db
+*.log
+
+__pycache__/
+*.pyc
+*.[tT][nN]6
+
+*.baiduyun.*
+
